@@ -86,7 +86,9 @@ $^*$ Ecological validity refers to how well the results of a study can be applie
 
 - **DrugAgent (Inoue et al., 2024)**: A multi-agent framework that leverages machine learning and knowledge integration to enhance drug repurposing by training robust drug-target interaction models, extracting data from various biomedical databases, and validating predictions through literature analysis. 
 
-- **MedAgents (Tang et al., 2024a)**: A framework where large language models (LLMs) assume specialized roles and engage in collaborative, multi-round discussions to enhance zero-shot medical reasoning without additional training. 
+- **MedAgents (Tang et al., 2024a)**: A framework where large language models (LLMs) assume specialized roles and engage in collaborative, multi-round discussions to enhance zero-shot medical reasoning without additional training.
+
+- **[ChatSpatial](https://github.com/cafferychen777/ChatSpatial) (Yang et al., 2026)**: An MCP-based platform for spatial transcriptomics that uses schema-enforced orchestration rather than free-form code generation. Integrates 60+ methods across Python and R into a single conversational workflow for spatial domains, deconvolution, cell communication, and trajectory analysis. [Paper](https://doi.org/10.64898/2026.02.26.708361)
 
 ### Chemistry and Material Science
 - **Chemist-X (Chen et al., 2023)**: An AI agent leveraging retrieval-augmented generation (RAG) and large language models (LLMs) to automate reaction condition recommendations in chemical synthesis, bridging the gap between computational tools and chemical research.
