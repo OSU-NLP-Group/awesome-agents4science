@@ -17,6 +17,7 @@ This repository contains a curated list of papers on LLMs and agents for scienti
 
 | **Paper**          | **R&D Tasks**         | **Scientific Domains**                                                                                           | **Num of Evaluation Examples** | **Source**                    | **Ecological Validity**$^*$ | **Contamination Risk** | **Human Performance** | **Time Horizon** |
 |--------------------|-----------------------|------------------------------------------------------------------------------------------------------------------|--------------------------------|-------------------------------|-------------------------|------------------------|-----------------------|------------------|
+| [Rule2DRC](https://arxiv.org/abs/2605.15669)        | Code Generation       | Electronic Design Automation                                                                                     | 1,000                          | SkyWater PDK, Synthetic Rules, GDS Layouts | Expert Reviewed         | Low                    | N/A                   | -                |
 | [Discovery Bench](https://arxiv.org/abs/2407.01725) | Code Generation       | Sociology, Biology, Economics, Engineering, Meta-science, Humanities                                             | 239 (Real) / 903 (Synth)       | Publications                  | N/A                     | Medium                 | N/A                   | -                |
 | [SciCode](https://arxiv.org/abs/2407.13168)         | Code Generation       | Mathematics, Physics, Biology, Chemistry, Material Science                                                       | 80                             | Publications                  | Expert Validated        | Low                    | N/A                   | -                |
 | [BLADE](https://arxiv.org/abs/2408.09667)          | Code Generation       | Behavioral Sciences, Finance and Economics, Demographics, Education, Health and Well-being, Evolutionary Biology | 12                             | Publications                  | Expert Validated        | Medium                 | N/A                   | -                |
@@ -53,6 +54,8 @@ $^*$ Ecological validity refers to how well the results of a study can be applie
 - **DSBench (Jing et al., 2024)**: Answer data analysis or modeling questions by writing programs to derive the solutions.
 
 - **DA-Code (Huang et al., 2024b)**: Write Python programs and SQL queries to solve complex Data Science tasks, including data wrangling, machine learning, and so on.
+
+- **Rule2DRC (Kim et al., 2026)**: Translate natural-language chip design rules into executable KLayout DRC scripts and evaluate them by running against labeled chip layouts.
 
 - **CHIME (Hsu et al., 2024)**: Produce hierarchical organizations of scientific studies to assist researchers with literature review. 
 
@@ -161,6 +164,8 @@ $^*$ Ecological validity refers to how well the results of a study can be applie
 - Yiming Huang, Jianwen Luo, Yan Yu, Yitong Zhang, Fangyu Lei, Yifan Wei, Shizhu He, Lifu Huang, Xiao Liu, Jun Zhao, Kang Liu. 2024b. **DA-Code: Agent Data Science Code Generation Benchmark for Large Language Models**. In *EMNLP 2024*. https://arxiv.org/abs/2410.07331
 
 - Yoshitaka Inoue, Tianci Song, Tianfan Fu. 2024. **DrugAgent: Explainable Drug Repurposing Agent with Large Language Model-based Reasoning**. In *arXiv*. https://arxiv.org/abs/2408.13378 
+
+- Jinuk Kim, Junsoo Byun, Donghwi Hwang, Seong-Jin Park, Hyun Oh Song. 2026. **Rule2DRC: Benchmarking LLM Agents for DRC Script Synthesis with Execution-Guided Test Generation**. In *ICML 2026*. https://arxiv.org/abs/2605.15669
 
 - Qiao Jin, Zhizheng Wang, Yifan Yang, Qingqing Zhu, Donald Wright, Thomas Huang, W John Wilbur, Zhe He, Andrew Taylor, Qingyu Chen, Zhiyong Lu. 2024a. **AgentMD: Empowering Language Agents for Risk Prediction with Large-Scale Clinical Tool Learning**. In *arXiv*. https://arxiv.org/abs/2402.13225
 
