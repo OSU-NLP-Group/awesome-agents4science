@@ -121,6 +121,8 @@ $^*$ Ecological validity refers to how well the results of a study can be applie
 
 
 ## Opinions and Prospectives
+- **He et al. (2026)**: The position paper argues that autonomous research systems shift the human role from experimenter to research director, relocating scientific accountability from a successful run to an admissible claim, and proposes a research-director bundle (objective sheet, program boundaries, discovery trace, verification ledger, provenance bundle, role map) for governing agent-driven research.
+
 - **Tang et al. (2024b)**: The paper examines the potential risks associated with large language model (LLM)-based agents in scientific research, proposing a triadic safeguarding framework involving human regulation, agent alignment, and agent regulation to mitigate these vulnerabilities.
 
 - **Messeri and Crockett (2024)**: The paper examines how the integration of artificial intelligence (AI) in scientific research may lead to overestimations of understanding, potentially fostering uniformity in methodologies and diminishing scientific innovation.
@@ -153,6 +155,8 @@ $^*$ Ecological validity refers to how well the results of a study can be applie
 - Alireza Ghafarollahi, Markus J. Buehler. 2024b. **ProtAgents: Protein discovery via large language model multi-agent collaborations combining physics and machine learning**. In *arXiv*. https://arxiv.org/abs/2402.04268
 
 - Ken Gu, Ruoxi Shang, Ruien Jiang, Keying Kuang, Richard-John Lin, Donghe Lyu, Yue Mao, Youran Pan, Teng Wu, Jiaqian Yu, Yikun Zhang, Tianmai M. Zhang, Lanyi Zhu, Mike A. Merrill, Jeffrey Heer, Tim Althoff. **BLADE: Benchmarking Language Model Agents for Data-Driven Science**. In *arXiv*. https://arxiv.org/abs/2408.09667
+
+- Chaoyue He, Xin Zhou, Di Wang, Hong Xu, Wei Liu, Chunyan Miao. 2026. **The AutoResearch Moment: From Experimenter to Research Director**. In *Preprints*. https://www.preprints.org/manuscript/202603.1329
 
 - Chao-Chun Hsu, Erin Bransom, Jenna Sparks, Bailey Kuehl, Chenhao Tan, David Wadden, Lucy Lu Wang, and Aakanksha Naik. 2024. **CHIME: LLM-Assisted Hierarchical Organization of Scientific Studies for Literature Review Support**. In *Findings of ACL 2024*. https://arxiv.org/abs/2407.16148
 
