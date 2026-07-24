@@ -14,6 +14,7 @@ This repository contains a curated list of papers on LLMs and agents for scienti
 - [Full Bibliography](#full-bibliography)
 
 ## Benchmarks and Evaluation
+- **[REFUTE](https://bgpt.pro/refute)** — Scientific critique & epistemic calibration (judge-free). Tests whether models overclaim on recent science summaries; critique skill ≠ calibration. [Dataset](https://huggingface.co/datasets/BGPT-OFFICIAL/refute) · [Leaderboard](https://huggingface.co/spaces/BGPT-OFFICIAL/refute-leaderboard)
 
 | **Paper**          | **R&D Tasks**         | **Scientific Domains**                                                                                           | **Num of Evaluation Examples** | **Source**                    | **Ecological Validity**$^*$ | **Contamination Risk** | **Human Performance** | **Time Horizon** |
 |--------------------|-----------------------|------------------------------------------------------------------------------------------------------------------|--------------------------------|-------------------------------|-------------------------|------------------------|-----------------------|------------------|
