@@ -119,6 +119,10 @@ $^*$ Ecological validity refers to how well the results of a study can be applie
 
 - **CoI agent (Li et al., 2024a)**: An LLM-based system that organizes relevant literature into a sequential structure to emulate the progressive development within a research domain, thereby enhancing the generation of novel research ideas. 
 
+- **Agon (Sun et al., 2026)**: A large language model-based research orchestrator that organizes autonomous scientific discovery around reusable scientist/coder/auditor loops, deployed across 10+ disciplines over 444 Prompt Economy iterations with a taxonomy of failure modes along severity, fixability, and capability locus.
+
+- **AutoNumerics (Du et al., 2026)**: A multi-agent pipeline that autonomously designs, implements, and verifies numerical PDE solvers from natural language descriptions, achieving geometric mean nRMSE of 9.00e-9 on CodePDE benchmarks through planner-driven spectral method selection and residual-based self-verification.
+
 
 ## Opinions and Prospectives
 - **Tang et al. (2024b)**: The paper examines the potential risks associated with large language model (LLM)-based agents in scientific research, proposing a triadic safeguarding framework involving human regulation, agent alignment, and agent regulation to mitigate these vulnerabilities.
