@@ -120,6 +120,7 @@ $^*$ Ecological validity refers to how well the results of a study can be applie
 - **CoI agent (Li et al., 2024a)**: An LLM-based system that organizes relevant literature into a sequential structure to emulate the progressive development within a research domain, thereby enhancing the generation of novel research ideas. 
 
 
+- [Ivy Tendril](https://github.com/Ivy-Interactive/Ivy-Tendril): Open-source agentic software factory with an amazing UI that handles parallel Git worktrees for you, complete with programmatic verifications and fast review loops.
 ## Opinions and Prospectives
 - **Tang et al. (2024b)**: The paper examines the potential risks associated with large language model (LLM)-based agents in scientific research, proposing a triadic safeguarding framework involving human regulation, agent alignment, and agent regulation to mitigate these vulnerabilities.
 
